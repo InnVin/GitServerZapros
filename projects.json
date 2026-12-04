@@ -5,12 +5,6 @@
     "branch": "main",
     "after": "bash /opt/gsz/install.sh --refresh"
   },
-  "InnVin/DKP": {
-    "name": "dkp",
-    "dir": "/opt/dkp",
-    "branch": "main",
-    "after": "if [ -f deploy/after-update.sh ]; then bash deploy/after-update.sh; fi"
-  },
   "InnVin/FamilyTree": {
     "name": "familytree",
     "dir": "/root/FamilyTree",
