@@ -66,7 +66,7 @@
     "branch": "main",
     "after": "bash deploy/after-update.sh"
   },
-  "InnVin/BeyeAs": {
+  "InnVin/BeyeAs14": {
     "name": "beyeas",
     "dir": "/opt/beyeas",
     "branch": "main",
