@@ -65,5 +65,11 @@
     "dir": "/opt/plenrka",
     "branch": "main",
     "after": "bash deploy/after-update.sh"
+  },
+  "InnVin/BeyeAs": {
+    "name": "beyeas",
+    "dir": "/opt/beyeas",
+    "branch": "main",
+    "after": "bash deploy/after-update.sh"
   }
 }
