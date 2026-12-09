@@ -71,5 +71,11 @@
     "dir": "/opt/beyeas",
     "branch": "main",
     "after": "bash deploy/after-update.sh"
+  },
+  "InnVin/Kisa": {
+    "name": "kisa",
+    "dir": "/opt/kisa",
+    "branch": "main",
+    "after": "bash deploy/after-update.sh"
   }
 }
