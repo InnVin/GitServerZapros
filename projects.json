@@ -77,5 +77,11 @@
     "dir": "/opt/kisa",
     "branch": "main",
     "after": "bash deploy/after-update.sh"
+  },
+  "InnVin/iziKVIZI": {
+    "name": "izikvizi",
+    "dir": "/opt/izikvizi",
+    "branch": "main",
+    "after": "bash deploy/after-update.sh"
   }
 }
