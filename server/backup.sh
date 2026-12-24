@@ -38,6 +38,7 @@ db /var/lib/dkp/dkp.db
 put /var/lib/dkp/backups
 put /var/lib/kvartplata/data.json
 put /var/lib/dairy/data.json
+put /var/lib/izikvizi
 put /var/lib/plenrka/state.json
 put /var/lib/family
 put /var/lib/snack/data
@@ -90,7 +91,7 @@ nahodki14_copy || echo "innvin-backup: Nahodki14 пропущен (ошибка 
   echo "Файлов: $(find "$R" -type f | wc -l), всего $(du -sh --apparent-size "$R" | cut -f1)"
   echo
   echo "Размеры по проектам:"
-  for p in familytree dkp kvartplata family snack avto pointeresam14; do
+  for p in familytree dkp kvartplata family snack avto pointeresam14 izikvizi; do
     if [ -d "$R/var/lib/$p" ]; then printf '  %-12s %s\n' "$p" "$(du -sh --apparent-size "$R/var/lib/$p" | cut -f1)"; fi
   done
   if [ -d "$R/opt/nahodki14" ]; then printf '  %-12s %s (база: %s)\n' nahodki14 "$(du -sh --apparent-size "$R/opt/nahodki14" | cut -f1)" "$N14_DB"; fi
